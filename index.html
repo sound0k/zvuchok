@@ -1,0 +1,37 @@
+﻿<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#171312" />
+    <link id="app-favicon" rel="icon" type="image/svg+xml" href="./docs/favicon.svg" />
+    <title>Звучок</title>
+    <script>
+      const isDevHost =
+        window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1";
+
+      if (isDevHost) {
+        document.getElementById("app-favicon")?.setAttribute("href", "/favicon.svg");
+
+        const devScript = document.createElement("script");
+        devScript.type = "module";
+        devScript.src = "/src/main.tsx";
+        document.head.appendChild(devScript);
+      } else {
+        const style = document.createElement("link");
+        style.rel = "stylesheet";
+        style.href = "./docs/assets/app.css";
+        document.head.appendChild(style);
+
+        const prodScript = document.createElement("script");
+        prodScript.type = "module";
+        prodScript.src = "./docs/assets/app.js";
+        document.head.appendChild(prodScript);
+      }
+    </script>
+  </head>
+  <body>
+    <noscript>Для работы Звучка нужен включённый JavaScript.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

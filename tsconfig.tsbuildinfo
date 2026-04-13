@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/appclean.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/content/sitecontent.d.ts","./src/data/mockdata.ts","./src/lib/auth.ts","./src/lib/repositories.ts","./src/lib/supabase.ts","./src/types/music.ts"],"version":"5.9.3"}

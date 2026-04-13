@@ -1,0 +1,20 @@
+[
+  {
+    "title": "HAZA II",
+    "artist": "UdieNnx",
+    "src": "assets/music/track1.mp3",
+    "cover": "assets/covers/cover1.jpg"
+  },
+  {
+    "title": "HAZA II (Slowed)",
+    "artist": "UdieNnx",
+    "src": "assets/music/track2.mp3",
+    "cover": "assets/covers/cover1.jpg"
+  },
+  {
+    "title": "HAZA II (Super Slowed)",
+    "artist": "UdieNnx",
+    "src": "assets/music/track3.mp3",
+    "cover": "assets/covers/cover1.jpg"
+  }
+]
